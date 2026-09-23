@@ -280,13 +280,3 @@ Valid keys inside each mapping field:
   - the code does not hardcode a small fixed currency list here; it matches whatever `currency` values exist in your metadata
 
 
-
-
-
-## AI Usage
-
-We started this project by building on the given project description, and then expanding it by choosing to add a decision layer and strategizer ourselves. Then, we passed our ideas into AI, and had it consult and refine our proposal ideas. 
-
-Afterward, we focused on starting with a barebones idea, and had Chat GPT help us craft the optimal prompt to create a bare bones version of our project in Codex. From there, we went in ourselves and checked for errors. Then, through an iterative process, we tested out different ideas and had Codex help with the implementation and updating the README as we went along. 
-
-At the end, we had ChatGPT assess whether our code correctly matched our original project goals, and if the reports had any errors. 
